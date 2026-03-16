@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: 
+
+Sitemap: https://noface.net/sitemap.xml
